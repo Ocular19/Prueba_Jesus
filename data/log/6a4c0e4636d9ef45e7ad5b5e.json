@@ -121,5 +121,54 @@
         "fecha_limite": "26-11-2026"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-01T22:26:37.392502+00:00",
+    "changes": [
+      "'ECB': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 31-12-2026).",
+      "'ECB': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 03-12-2026).",
+      "'ECC': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 31-12-2026).",
+      "'ECC': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 03-12-2026).",
+      "'EMT': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 31-12-2026).",
+      "'EMT': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 03-12-2026)."
+    ],
+    "alerts": [
+      {
+        "casilla": "ECB",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "31-12-2026"
+      },
+      {
+        "casilla": "ECB",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "03-12-2026"
+      },
+      {
+        "casilla": "ECC",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "31-12-2026"
+      },
+      {
+        "casilla": "ECC",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "03-12-2026"
+      },
+      {
+        "casilla": "EMT",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "31-12-2026"
+      },
+      {
+        "casilla": "EMT",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "03-12-2026"
+      }
+    ]
   }
 ]
