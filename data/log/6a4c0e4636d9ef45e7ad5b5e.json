@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T19:10:10.813821+00:00",
-    "changes": [
-      "Casilla 'IT E' cambió de estado: en_curso -> completado",
-      "Avance general del proyecto: 16% → 17%.",
-      "Avance de requisitos para inicio de PES: 18% → 19%."
-    ],
-    "alerts": [
-      {
-        "casilla": "IT E",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-25T13:59:39.835619+00:00",
-    "changes": [
-      "Casilla 'ECAP' cambió de estado: pendiente -> en_curso",
-      "Casilla 'ECB' cambió de estado: pendiente -> en_curso",
-      "Casilla 'ECC' cambió de estado: pendiente -> en_curso",
-      "Casilla 'EMT' cambió de estado: pendiente -> en_curso",
-      "Casilla 'GM' cambió de estado: pendiente -> en_curso",
-      "'ECAP': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 26-11-2026).",
-      "'ECB': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 26-11-2026).",
-      "'ECC': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 26-11-2026).",
-      "'EMT': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 26-11-2026).",
-      "'GM': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 26-11-2026).",
-      "Avance general del proyecto: 17% → 18%.",
-      "Avance de requisitos para inicio de PES: 19% → 21%."
-    ],
-    "alerts": [
-      {
-        "casilla": "ECAP",
-        "evento": "Cambió de estado (pendiente → en_curso)",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "ECB",
-        "evento": "Cambió de estado (pendiente → en_curso)",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "ECC",
-        "evento": "Cambió de estado (pendiente → en_curso)",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "EMT",
-        "evento": "Cambió de estado (pendiente → en_curso)",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "GM",
-        "evento": "Cambió de estado (pendiente → en_curso)",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "ECAP",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "ECB",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "ECC",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "EMT",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      },
-      {
-        "casilla": "GM",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "26-11-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-01T22:26:37.392502+00:00",
     "changes": [
       "'ECB': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 31-12-2026).",
@@ -161,6 +66,34 @@
         "evento": "Nuevo pendiente",
         "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
         "fecha_limite": "23-12-2026"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T15:51:11.438677+00:00",
+    "changes": [
+      "'ECB': avanzó de etapa — ahora Esperando que Grenergy cargue un documento (fecha límite 04-01-2027).",
+      "'ECC': avanzó de etapa — ahora Esperando que Grenergy cargue un documento (fecha límite 04-01-2027).",
+      "'EMT': avanzó de etapa — ahora Esperando que Grenergy cargue un documento (fecha límite 04-01-2027)."
+    ],
+    "alerts": [
+      {
+        "casilla": "ECB",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "04-01-2027"
+      },
+      {
+        "casilla": "ECC",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "04-01-2027"
+      },
+      {
+        "casilla": "EMT",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "04-01-2027"
       }
     ]
   }
